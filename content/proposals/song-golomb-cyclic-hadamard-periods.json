@@ -1,0 +1,24 @@
+{
+  "id": "song-golomb-cyclic-hadamard-periods",
+  "title": "Song–Golomb conjecture on the periods of cyclic Hadamard difference sets",
+  "statement": "Let $n$ be a positive integer and let $v=4n-1$. Suppose there exists a subset $D$ of the additive group $\\mathbb{Z}/v\\mathbb{Z}$ with $|D|=2n-1$ such that, for every nonzero residue $r$, exactly $n-1$ ordered pairs $(x,y)$ in $D\\times D$ satisfy $x-y=r$. Prove or disprove that at least one of the following holds: $v$ is prime, $v=p(p+2)$ for primes $p$ and $p+2$, or $v=2^t-1$ for a positive integer $t$.",
+  "why_open": "Golomb and Song posed this necessary condition in 1994. The unbounded conjecture remains open. In December 2026, Generalised Superintelligence reported exclusions for the seven previously unresolved periods below 10,000. Zhang and Huang independently excluded three of those periods (8835, 9135, 9215). Above 10,000, the period 10043, for example, is listed as open in the La Jolla cyclic table and undecided in GSI's cyclic difference-set sweep. These finite computations do not settle the classification for all periods.",
+  "references": [
+    "https://doi.org/10.1109/18.335939",
+    "https://arxiv.org/abs/2612.03150",
+    "https://github.com/Generalised-Superintelligence/Cyclic-Hadamard",
+    "https://generalised.si/research",
+    "https://github.com/dmgordo/difference-sets",
+    "https://github.com/Generalised-Superintelligence/Cyclic-Difference-Sets"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Number Theory"
+  ],
+  "authors": [
+    "Solomon W. Golomb",
+    "Hong-Yeop Song"
+  ],
+  "year": 1994,
+  "proposer": "advancedsuperintelligence"
+}
